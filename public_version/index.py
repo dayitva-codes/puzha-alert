@@ -1,11 +1,13 @@
 """The public website. It keeps nothing: each visitor's checks stay in their own browser.
 It only knows the five real orders, needs no AI key, and never receives anyone's PDF."""
 import json
+import sys
 from datetime import datetime, timezone
 from pathlib import Path
 
 from fastapi import Body, FastAPI, HTTPException
 
+sys.path.insert(0, str(Path(__file__).parent))  # Vercel does not look in this folder by itself
 import drafts
 from facts import CONDITIONS, FACTS, FLOW, GATES, RESTRICTIONS, clean, doubts
 

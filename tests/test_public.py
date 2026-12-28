@@ -1,5 +1,6 @@
 import importlib.util
 import json
+import subprocess
 import sys
 from pathlib import Path
 
@@ -52,3 +53,12 @@ def test_site_holds_no_keys_uploads_or_ai_code(site):
     names = {p.name for p in out.rglob("*")}
     assert not names & {"reader.py", "app.py", "data", ".env"} and not list(out.rglob("*.pdf"))
     assert {r.path for r in mod.app.routes} == {"/api/setup", "/api/act"}
+
+@pytest.mark.parametrize("entry", ["setup.py", "act.py"])
+def test_server_starts_without_the_project_folder_on_the_path(site, entry):
+    """Vercel loads each file alone, so it has to find its own helper files."""
+    out, _, _ = site
+    code = ("import importlib.util, sys; s = importlib.util.spec_from_file_location('entry', sys.argv[1]); "
+            "m = importlib.util.module_from_spec(s); s.loader.exec_module(m); print(len(m.app.routes) > 1)")
+    r = subprocess.run([sys.executable, "-I", "-c", code, str(out / "api" / entry)], capture_output=True, text=True)
+    assert r.stdout.strip() == "True", r.stderr

@@ -20,6 +20,9 @@ def build(out=HERE / "site"):
     (out / "public" / "static" / "index.html").unlink()
     for f in (HERE / "facts.py", HERE / "drafts.py", HERE / "public_version" / "index.py"):
         shutil.copy(f, out / "api" / f.name)
+    for name in ("setup", "act"):  # Vercel gives each address its own file
+        (out / "api" / f"{name}.py").write_text(
+            "import sys\nfrom pathlib import Path\n\nsys.path.insert(0, str(Path(__file__).parent))\nfrom index import app\n", "utf-8")
     orders = {}
     for p in sorted(SAMPLES.glob("*.json")):
         s = json.loads(p.read_text("utf-8"))
@@ -43,8 +46,7 @@ def build(out=HERE / "site"):
     (out / "api" / "orders.json").write_text(json.dumps(orders, ensure_ascii=False), "utf-8")
     (out / "requirements.txt").write_text("fastapi==0.170.1\n", "utf-8")
     (out / "vercel.json").write_text(json.dumps({
-        "rewrites": [{"source": "/api/(.*)", "destination": "/api/index"}],
-        "functions": {"api/index.py": {"includeFiles": "api/**"}},
+        "functions": {"api/*.py": {"includeFiles": "api/**"}},
         "headers": [{"source": "/(.*)", "headers": [
             {"key": "Content-Security-Policy", "value": CSP}, {"key": "X-Content-Type-Options", "value": "nosniff"},
             {"key": "Referrer-Policy", "value": "no-referrer"}]}],

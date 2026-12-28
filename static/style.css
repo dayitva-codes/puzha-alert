@@ -30,7 +30,7 @@ header{background:linear-gradient(115deg,#10181a,#1d2c2f 55%,#2b3a3b);color:#fff
 .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
 .scan{margin:0;position:relative}
 .scan .paper{position:relative;border-radius:12px;overflow:hidden;background:#fff}
-.scan img{display:block;width:100%}
+.scan img{display:block;width:100%;height:auto}
 .mark{position:absolute;left:3%;right:3%;background:var(--marker);mix-blend-mode:multiply;border-radius:3px}
 .m1{top:41.4%;height:5%}.m2{top:47.8%;height:4.6%}.m3{top:87.3%;height:4.2%}.m4{top:91.6%;height:4.2%}
 .scan figcaption{display:grid;grid-template-columns:repeat(4,auto);gap:4px 20px;margin-top:14px;font-size:0.9375rem;color:#c9d3d4}

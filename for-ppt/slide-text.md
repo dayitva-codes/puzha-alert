@@ -33,7 +33,7 @@ Picture: docs/2-check.png
 
 **6. Demo**
 Video: puzhaalert-demo.mp4
-Small text: Real order of 22 October 2025, using a saved AI reading. Try it: [link]
+Small text: Real order of 22 October 2025, using a saved AI reading. Try it: puzha-alert.vercel.app
 
 **7. Proof and limits**
 Big number: 38 of 50 facts fully right
@@ -47,7 +47,7 @@ Small text: One AI reading, five real orders from 2020 to 2026, scored strictly.
 Headline: Every order, understood by everyone it affects.
 - Malayalam, Tamil and Hindi speakers check the wording.
 - Try it with one resort and one panchayat.
-[Names] [Contact] [Link or QR code]
+[Names] [Contact] puzha-alert.vercel.app (add a QR code if there is room)
 
 ## Before you submit
 - Don't say PuzhaAlert would have stopped the December 2025 stranding at Athirappilly. We found no published order for that release.

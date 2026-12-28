@@ -3,6 +3,8 @@
 **PuzhaAlert turns official dam release orders into warnings people can read.**
 *Puzha* means "river" in Malayalam.
 
+**Try it now: [puzha-alert.vercel.app](https://puzha-alert.vercel.app)** (no sign-in needed)
+
 ![An order in Malayalam becomes alerts in four languages](docs/1-home.png)
 
 ## The problem
@@ -24,7 +26,7 @@ It writes drafts only. It has no way to send a message.
 
 ## See it in one minute
 
-Open the app and press **Try the 1-minute demo**. It uses a real order from 22 October 2025. You need no PDF, account or key.
+Open [puzha-alert.vercel.app](https://puzha-alert.vercel.app) and press **Try the 1-minute demo**. It uses a real order from 22 October 2025. You need no PDF, account or key.
 
 We pre-checked 14 facts. One is left for you, because the AI's two readings disagree:
 

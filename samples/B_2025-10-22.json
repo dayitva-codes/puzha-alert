@@ -1,0 +1,228 @@
+{
+ "title": "22 Oct 2025, Poringalkuthu",
+ "sha256": "c377bbf3a8dd24d0ab49a48060316ca6cefd4a37772b49a1118dc468d32e3534",
+ "note": "Saved reading. 'first' comes from the frozen 5-order test (machine-read text); 'second' from an AI check of the page images. Not checked by a Malayalam reader.",
+ "first": {
+  "order_no": "DCTSR/5083/2023-K1",
+  "order_date": "2025-10-22",
+  "dam": "Poringalkuthu",
+  "gates": "spillway_shutters",
+  "level_now": "419.80 m",
+  "level_limit": "Maximum 424 m",
+  "max_release": "200 cumecs",
+  "hours": "daytime",
+  "period": "",
+  "conditions": [],
+  "restrictions": [
+   "entering",
+   "playing",
+   "washing",
+   "photography"
+  ]
+ },
+ "second": {
+  "order_no": "DCTSR/5083/2023-K1",
+  "order_date": "2025-10-22",
+  "dam": "Poringalkuthu",
+  "river": "Chalakudy",
+  "gates": "spillway_shutters",
+  "flow_now": "",
+  "level_now": "419.80 m",
+  "level_limit": "Maximum 424 m",
+  "max_release": "200 cumecs",
+  "hours": "daytime",
+  "period": "",
+  "conditions": [],
+  "restrictions": [
+   "entering",
+   "bathing",
+   "washing",
+   "photography",
+   "fishing",
+   "tourist_spots"
+  ],
+  "warning_bodies": [
+   "Chalakudy Municipality",
+   "Athirappilly Panchayat",
+   "Pariyaram Panchayat",
+   "Meloor Panchayat",
+   "Kadukutty Panchayat",
+   "Annamanada Panchayat",
+   "Kuzhur Panchayat",
+   "Eriyad Panchayat"
+  ],
+  "tasks": [
+   "Executive Engineer, Research & Dam Safety Division, Idamalayar | Inform the District Disaster Management Authorities (Thrissur and Ernakulam) and departments before opening the gates in stages",
+   "District Police Chief, Thrissur (Rural) | Restrict entering the river, bathing, washing clothes and photography; prepare for emergencies",
+   "Tahsildars of Chalakudy, Mukundapuram and Kodungallur; Joint Director, Local Self Government Department Thrissur | Take precautions, including preparing flood relief camps",
+   "Municipality and panchayat secretaries | Warn the public by loudspeaker",
+   "Deputy Director of Fisheries | Strictly control fishing in the Chalakudy River",
+   "Divisional Forest Officers, Chalakudy and Vazhachal | Strict control and safety at riverside tourist spots",
+   "District Fire Officer | Prepare for emergencies",
+   "Executive Engineer | Inform the District Information Officer and others concerned when water is released",
+   "District Information Officer | Issue warnings through TV, radio and newspapers",
+   "Executive Engineer, Research & Dam Safety Division, Idamalayar | Report the dam water level every hour to the District Emergency Operations Centre",
+   "Revenue Divisional Officer, Irinjalakuda | Supervise all of the above"
+  ]
+ },
+ "sources": {
+  "order_no": {
+   "quote": "ഉത്തരവ് നമ്പർ DCTSR/5083/2023-K1",
+   "places": [
+    [
+     1,
+     560,
+     598
+    ]
+   ],
+   "english": "Order number DCTSR/5083/2023-K1"
+  },
+  "order_date": {
+   "quote": "തീയതി : 22/10/2025",
+   "places": [
+    [
+     1,
+     560,
+     598
+    ]
+   ],
+   "english": "Date: 22/10/2025"
+  },
+  "dam": {
+   "quote": "പൊരിങ്ങൽക്കുത്ത് ഡാമിലെ ജലനിരപ്പ്",
+   "places": [
+    [
+     1,
+     262,
+     328
+    ]
+   ],
+   "english": "The water level in Poringalkuthu dam"
+  },
+  "river": {
+   "quote": "ചാലക്കുടി പുഴയിലേക്ക് ഒഴുക്കുന്നതിന്",
+   "places": [
+    [
+     1,
+     295,
+     358
+    ]
+   ],
+   "english": "To release it into the Chalakudy River"
+  },
+  "gates": {
+   "quote": "സ്പിൽവേ ഷട്ടറുകൾ ഘട്ടം ഘട്ടമായി തുറന്ന്",
+   "places": [
+    [
+     1,
+     1046,
+     1084
+    ]
+   ],
+   "english": "Opening the spillway shutters in stages"
+  },
+  "level_now": {
+   "quote": "നിലവിലെ ജലനിരപ്പ് 419.80 മീറ്ററാണെന്നും",
+   "places": [
+    [
+     1,
+     622,
+     658
+    ]
+   ],
+   "english": "The present water level is 419.80 metres"
+  },
+  "level_limit": {
+   "quote": "പരമാവധി ജലനിരപ്പ് 424 മീറ്ററാണെന്നും",
+   "places": [
+    [
+     1,
+     622,
+     694
+    ]
+   ],
+   "english": "The maximum water level is 424 metres"
+  },
+  "max_release": {
+   "quote": "200 ക്യുമെക്സ് വരെ അധികജലം",
+   "places": [
+    [
+     1,
+     1046,
+     1118
+    ]
+   ],
+   "english": "Excess water up to 200 cumecs"
+  },
+  "hours": {
+   "quote": "പകൽ സമയങ്ങളിൽ",
+   "places": [
+    [
+     1,
+     1010,
+     1048
+    ]
+   ],
+   "english": "In the daytime"
+  },
+  "restrictions": {
+   "quote": "പുഴയിൽ ഇറങ്ങുന്നതിനും പുഴയിൽ കുളിക്കുന്നതിനും വസ്ത്രങ്ങൾ അലക്കുന്നതിനും ഫോട്ടോ എടുക്കുന്നതിനും ... മത്സ്യബന്ധനത്തിന് ... വിനോദ സഞ്ചാര കേന്ദ്രങ്ങളിൽ",
+   "places": [
+    [
+     1,
+     1505,
+     1610
+    ],
+    [
+     2,
+     222,
+     292
+    ],
+    [
+     2,
+     300,
+     402
+    ]
+   ],
+   "english": "Entering the river, bathing in the river, washing clothes and taking photos ... fishing ... tourist spots on the river bank"
+  },
+  "warning_bodies": {
+   "quote": "ചാലക്കുടി മുൻസിപ്പൽ സെക്രട്ടറി, അതിരപ്പിള്ളി ഗ്രാമപഞ്ചായത്ത് സെക്രട്ടറി ...",
+   "places": [
+    [
+     1,
+     1770,
+     1880
+    ],
+    [
+     2,
+     68,
+     214
+    ]
+   ],
+   "english": "Chalakudy municipal secretary, Athirappilly panchayat secretary ... and the others listed"
+  },
+  "tasks": {
+   "quote": "നിർദ്ദേശങ്ങൾ 1-10",
+   "places": [
+    [
+     1,
+     1292,
+     1396
+    ],
+    [
+     1,
+     1470,
+     1880
+    ],
+    [
+     2,
+     68,
+     860
+    ]
+   ],
+   "english": "The numbered directions, each naming an officer and a duty"
+  }
+ },
+ "about": "The AI's two readings disagree about one word. See if you can tell which is right."
+}

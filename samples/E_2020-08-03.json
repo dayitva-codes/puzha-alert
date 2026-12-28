@@ -1,0 +1,246 @@
+{
+ "title": "3 Aug 2020, Poringalkuthu",
+ "sha256": "2cd98167915f8833dbe55e96ba698340346b237cd5faa5b505a68a3e62bfe164",
+ "note": "Saved reading. 'first' comes from the frozen 5-order test (machine-read text); 'second' from an AI check of the page images. Not checked by a Malayalam reader.",
+ "first": {
+  "order_no": "K1-4286/2020",
+  "order_date": "2020-08-03",
+  "dam": "Poringalkuthu",
+  "gates": "sluice_valves",
+  "level_now": "419.80 m at 07:00",
+  "level_limit": "Not above 415 m",
+  "max_release": "",
+  "hours": "06:00-16:00",
+  "period": "2020-08-04 to 2020-08-10",
+  "conditions": [],
+  "restrictions": [
+   "entering",
+   "bathing",
+   "washing",
+   "photography"
+  ]
+ },
+ "second": {
+  "order_no": "K1-4286/2020",
+  "order_date": "2020-08-03",
+  "dam": "Poringalkuthu",
+  "river": "Chalakudy",
+  "gates": "sluice_valves",
+  "flow_now": "yes",
+  "level_now": "419.80 m at 07:00",
+  "level_limit": "Not above 415 m",
+  "max_release": "",
+  "hours": "06:00-16:00",
+  "period": "2020-08-04 to 2020-08-10",
+  "conditions": [
+   "until_threat_ends"
+  ],
+  "restrictions": [
+   "entering",
+   "bathing",
+   "washing",
+   "photography",
+   "fishing",
+   "tourist_spots"
+  ],
+  "warning_bodies": [
+   "Chalakudy Municipality",
+   "Athirappilly Panchayat",
+   "Pariyaram Panchayat",
+   "Meloor Panchayat",
+   "Kadukutty Panchayat",
+   "Annamanada Panchayat",
+   "Kuzhur Panchayat",
+   "Koratty Panchayat"
+  ],
+  "tasks": [
+   "District Police Chief, Thrissur (City and Rural) | Restrict entering the river, bathing, washing clothes and photography; prepare for emergencies",
+   "Tahsildars of Chalakudy, Mukundapuram and Kodungallur; Deputy Director of Panchayats, Thrissur | Take precautions, including preparing flood relief camps",
+   "Municipality and panchayat secretaries | Warn the public by loudspeaker",
+   "Deputy Director of Fisheries | Strictly control fishing in the Chalakudy River",
+   "Divisional Forest Officers, Chalakudy and Vazhachal | Strict control and safety at riverside tourist spots",
+   "Secretary, District Tourism Promotion Council | Put full control on tourists in place urgently",
+   "District Fire Officer | Prepare for emergencies",
+   "District Information Officer | Issue warnings through TV, radio and newspapers",
+   "Executive Engineer, Research & Dam Safety Division, Idamalayar | Report the dam water level every hour to the District Emergency Operations Centre",
+   "Revenue Divisional Officer, Irinjalakuda | Supervise all of the above"
+  ]
+ },
+ "sources": {
+  "order_no": {
+   "quote": "ഉത്തരവ് നമ്പർ കെ1-4286 / 2020",
+   "places": [
+    [
+     1,
+     645,
+     698
+    ]
+   ],
+   "english": "Order number K1-4286 / 2020"
+  },
+  "order_date": {
+   "quote": "തിയതി : 03.08.2020",
+   "places": [
+    [
+     1,
+     645,
+     698
+    ]
+   ],
+   "english": "Date: 03.08.2020"
+  },
+  "dam": {
+   "quote": "പൊരിങ്ങൽക്കുത്ത് ഡാമിലെ അധികജലം",
+   "places": [
+    [
+     1,
+     285,
+     342
+    ]
+   ],
+   "english": "Excess water in Poringalkuthu dam"
+  },
+  "river": {
+   "quote": "ചാലക്കുടിപുഴയിലേക്ക് ഒഴുക്കുന്നത്",
+   "places": [
+    [
+     1,
+     325,
+     380
+    ]
+   ],
+   "english": "Releasing it into the Chalakudy River"
+  },
+  "gates": {
+   "quote": "സ്ലൂയിസ് വാൽവുകൾ ... തുറന്ന്",
+   "places": [
+    [
+     2,
+     270,
+     435
+    ]
+   ],
+   "english": "Opening the sluice valves"
+  },
+  "level_now": {
+   "quote": "രാവിലെ 07.00 മണി സമയത്തെ ... ജലനിരപ്പ് 419.80 മീറ്ററാണെന്നും",
+   "places": [
+    [
+     1,
+     1080,
+     1205
+    ]
+   ],
+   "english": "At 07.00 in the morning ... the water level is 419.80 metres"
+  },
+  "level_limit": {
+   "quote": "415 മീറ്ററിൽ അധികരിക്കാതെ",
+   "places": [
+    [
+     1,
+     1920,
+     1978
+    ]
+   ],
+   "english": "Without going above 415 metres"
+  },
+  "hours": {
+   "quote": "രാവിലെ 6.00 മണി മുതൽ വൈകീട്ട് 4.00 മണിവരെയുള്ള",
+   "places": [
+    [
+     2,
+     270,
+     375
+    ]
+   ],
+   "english": "From 6.00 in the morning to 4.00 in the evening"
+  },
+  "period": {
+   "quote": "04.08.20 മുതൽ 10.08.20 വരെ",
+   "places": [
+    [
+     1,
+     1742,
+     1800
+    ]
+   ],
+   "english": "From 04.08.20 to 10.08.20"
+  },
+  "conditions": {
+   "quote": "ടി കാലയളവിൽ അല്ലെങ്കിൽ പ്രളയഭീഷണി ഒഴിവാകുന്നത് വരെ",
+   "places": [
+    [
+     1,
+     1920,
+     1978
+    ],
+    [
+     2,
+     138,
+     242
+    ]
+   ],
+   "english": "During this period, or until the flood threat ends"
+  },
+  "restrictions": {
+   "quote": "പുഴയിൽ ഇറങ്ങുന്നതിനും പുഴയിൽ കുളിക്കുന്നതിനും വസ്ത്രങ്ങൾ അലക്കുന്നതിനും ഫോട്ടോ എടുക്കുന്നതിനും ... മത്സ്യ ബന്ധനത്തിന് ... വിനോദ സഞ്ചാര കേന്ദ്രങ്ങളിൽ",
+   "places": [
+    [
+     2,
+     1098,
+     1205
+    ],
+    [
+     3,
+     145,
+     250
+    ],
+    [
+     3,
+     268,
+     430
+    ]
+   ],
+   "english": "Entering the river, bathing in the river, washing clothes and taking photos ... fishing ... tourist spots on the river bank"
+  },
+  "warning_bodies": {
+   "quote": "ചാലക്കുടി മുൻസിപ്പൽ സെക്രട്ടറി, അതിരപ്പിള്ളി ഗ്രാമപഞ്ചായത്ത് സെക്രട്ടറി ...",
+   "places": [
+    [
+     2,
+     1575,
+     1860
+    ]
+   ],
+   "english": "Chalakudy municipal secretary, Athirappilly panchayat secretary ... and the others listed"
+  },
+  "tasks": {
+   "quote": "നിർദ്ദേശങ്ങൾ 1-10",
+   "places": [
+    [
+     2,
+     985,
+     1860
+    ],
+    [
+     3,
+     145,
+     1090
+    ]
+   ],
+   "english": "The numbered directions, each naming an officer and a duty"
+  },
+  "flow_now": {
+   "quote": "ഡാമിൽ നിന്നും അധികജലം ചാലക്കുടി പുഴയിലേക്ക് ഒഴുകുന്നുണ്ടെങ്കിലും നിലവിൽ ജലനിരപ്പ് ഉയർന്നുകൊണ്ടിരിക്കുകയാണെന്നും",
+   "places": [
+    [
+     1,
+     1145,
+     1262
+    ]
+   ],
+   "english": "Although excess water is flowing from the dam into the Chalakudy River, the water level is still rising"
+  }
+ },
+ "about": "Oldest order. Allowed only for one week in August 2020."
+}

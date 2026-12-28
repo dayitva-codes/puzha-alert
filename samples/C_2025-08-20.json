@@ -1,0 +1,243 @@
+{
+ "title": "20 Aug 2025, Sholayar",
+ "sha256": "04391a01067aa6c70e098caeb8cfab63b40ef75bb104623bd863e3c0bf996951",
+ "note": "Saved reading. 'first' comes from the frozen 5-order test (machine-read text); 'second' from an AI check of the page images. Not checked by a Malayalam reader.",
+ "first": {
+  "order_no": "DCTSR/5083/2023-K1",
+  "order_date": "2025-08-20",
+  "dam": "Sholayar",
+  "gates": "gates_type_not_stated",
+  "level_now": "2662.60 ft at 15:00",
+  "level_limit": "Maximum 2663 ft",
+  "max_release": "400 cumecs",
+  "hours": "daytime",
+  "period": "",
+  "conditions": [],
+  "restrictions": [
+   "entering",
+   "playing",
+   "washing",
+   "photography"
+  ]
+ },
+ "second": {
+  "order_no": "DCTSR/5083/2023-K1",
+  "order_date": "2025-08-20",
+  "dam": "Sholayar",
+  "river": "Chalakudy",
+  "gates": "crest_or_radial_gates",
+  "flow_now": "",
+  "level_now": "2662.60 ft at 15:00",
+  "level_limit": "Maximum 2663 ft",
+  "max_release": "400 cumecs",
+  "hours": "daytime",
+  "period": "",
+  "conditions": [
+   "Releasing more than the permitted amount needs permission first"
+  ],
+  "restrictions": [
+   "entering",
+   "bathing",
+   "washing",
+   "photography",
+   "fishing",
+   "tourist_spots"
+  ],
+  "warning_bodies": [
+   "Chalakudy Municipality",
+   "Kodungallur Municipality",
+   "Athirappilly Panchayat",
+   "Pariyaram Panchayat",
+   "Meloor Panchayat",
+   "Kadukutty Panchayat",
+   "Annamanada Panchayat",
+   "Kuzhur Panchayat",
+   "Koratty Panchayat",
+   "Eriyad Panchayat"
+  ],
+  "tasks": [
+   "Executive Engineer, Research & Dam Safety Division, Idamalayar | Inform those concerned; make sure departments and local bodies have been alerted when shutters are raised",
+   "District Police Chief, Thrissur (City and Rural) | Restrict entering the river, bathing, washing clothes and photography; prepare for emergencies",
+   "Tahsildars of Chalakudy, Mukundapuram and Kodungallur; Joint Director, Local Self Government Department Thrissur | Take precautions, including preparing flood relief camps",
+   "Municipality and panchayat secretaries | Warn the public by loudspeaker",
+   "Deputy Director of Fisheries | Strictly control fishing in the Chalakudy River",
+   "Divisional Forest Officers, Chalakudy and Vazhachal | Strict control and safety at riverside tourist spots",
+   "District Fire Officer | Prepare for emergencies",
+   "Executive Engineer | Inform the District Information Officer and others concerned when water is released",
+   "District Information Officer | Issue warnings through TV, radio and newspapers",
+   "Deputy Chief Engineer, Research & Dam Safety Division III, Idamalayar | Report the dam water level every hour to the District Emergency Operations Centre",
+   "Revenue Divisional Officer, Irinjalakuda | Supervise all of the above"
+  ]
+ },
+ "sources": {
+  "order_no": {
+   "quote": "ഉത്തരവ് നമ്പർ DCTSR/5083/2023-K1",
+   "places": [
+    [
+     1,
+     632,
+     668
+    ]
+   ],
+   "english": "Order number DCTSR/5083/2023-K1"
+  },
+  "order_date": {
+   "quote": "തീയതി : 20/08/2025",
+   "places": [
+    [
+     1,
+     632,
+     668
+    ]
+   ],
+   "english": "Date: 20/08/2025"
+  },
+  "dam": {
+   "quote": "ഷോളയാർ ഡാമിലെ അധികജലം",
+   "places": [
+    [
+     1,
+     365,
+     428
+    ]
+   ],
+   "english": "Excess water in Sholayar dam"
+  },
+  "river": {
+   "quote": "ചാലക്കുടി പുഴയിലേക്ക് ഒഴുക്കി",
+   "places": [
+    [
+     1,
+     365,
+     428
+    ]
+   ],
+   "english": "Releasing it into the Chalakudy River"
+  },
+  "gates": {
+   "quote": "ഷോളയാർ ഡാമിന്റെ ഗേറ്റുകൾ ഘട്ടം ഘട്ടമായി ... റേഡിയൽ ഗേറ്റുകൾ",
+   "places": [
+    [
+     1,
+     1192,
+     1275
+    ],
+    [
+     2,
+     310,
+     346
+    ]
+   ],
+   "english": "The gates of Sholayar dam, in stages ... radial gates"
+  },
+  "level_now": {
+   "quote": "03.00pm സമയത്തെ ജലനിരപ്പ് 2662.60 അടിയാണെന്നും",
+   "places": [
+    [
+     1,
+     692,
+     768
+    ]
+   ],
+   "english": "The water level at 03.00 pm is 2662.60 feet"
+  },
+  "level_limit": {
+   "quote": "പരമാവധി ജലനിരപ്പായ 2663 അടിയിൽ നിയന്ത്രിക്കേണ്ടതാണെന്നും",
+   "places": [
+    [
+     1,
+     736,
+     812
+    ]
+   ],
+   "english": "To be controlled at the maximum level, 2663 feet"
+  },
+  "max_release": {
+   "quote": "പരമാവധി 400 ക്യുമെക്സ് വരെ",
+   "places": [
+    [
+     1,
+     1236,
+     1318
+    ]
+   ],
+   "english": "Up to a maximum of 400 cumecs"
+  },
+  "hours": {
+   "quote": "പകൽ സമയങ്ങളിൽ",
+   "places": [
+    [
+     1,
+     1192,
+     1232
+    ]
+   ],
+   "english": "In the daytime"
+  },
+  "conditions": {
+   "quote": "അനുമതി നൽകിയതിൽ കൂടുതലായി ജലം പുറത്തേക്കൊഴുക്കേണ്ട സാഹചര്യമുണ്ടെങ്കിൽ ... മുൻകൂട്ടി അധികാരികളുടെ അനുമതി തേടേണ്ടതും",
+   "places": [
+    [
+     1,
+     1590,
+     1712
+    ]
+   ],
+   "english": "If more water than permitted has to be released ... the authorities' permission must be sought first"
+  },
+  "restrictions": {
+   "quote": "പുഴയിൽ ഇറങ്ങുന്നതിനും പുഴയിൽ കുളിക്കുന്നതിനും വസ്ത്രങ്ങൾ അലക്കുന്നതിനും ഫോട്ടോ എടുക്കുന്നതിനും ... മത്സ്യ ബന്ധനത്തിന് ... വിനോദ സഞ്ചാര കേന്ദ്രങ്ങളിൽ",
+   "places": [
+    [
+     2,
+     395,
+     480
+    ],
+    [
+     2,
+     1015,
+     1098
+    ],
+    [
+     2,
+     1105,
+     1230
+    ]
+   ],
+   "english": "Entering the river, bathing in the river, washing clothes and taking photos ... fishing ... tourist spots on the river bank"
+  },
+  "warning_bodies": {
+   "quote": "ചാലക്കുടി / കൊടുങ്ങല്ലൂർ മുനിസിപ്പൽ സെക്രട്ടറി, അതിരപ്പിള്ളി ഗ്രാമപഞ്ചായത്ത് സെക്രട്ടറി ...",
+   "places": [
+    [
+     2,
+     795,
+     1008
+    ]
+   ],
+   "english": "Chalakudy municipal secretary, Athirappilly panchayat secretary ... and the others listed"
+  },
+  "tasks": {
+   "quote": "നിർദ്ദേശങ്ങൾ 1-10",
+   "places": [
+    [
+     1,
+     1360,
+     1410
+    ],
+    [
+     1,
+     1680,
+     1805
+    ],
+    [
+     2,
+     310,
+     1762
+    ]
+   ],
+   "english": "The numbered directions, each naming an officer and a duty"
+  }
+ },
+ "about": "A different dam, Sholayar, with the largest release limit of the five."
+}

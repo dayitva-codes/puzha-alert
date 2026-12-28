@@ -1,0 +1,254 @@
+{
+ "title": "1 Aug 2026, Poringalkuthu",
+ "sha256": "9d902a818540f1cf484dd34436fea30a0adff34365b023d5a37957507450968c",
+ "note": "Saved reading. 'first' comes from the frozen 5-order test (machine-read text); 'second' from an AI check of the page images. Not checked by a Malayalam reader.",
+ "first": {
+  "order_no": "DCTSR/5828/2026-K1",
+  "order_date": "2026-08-01",
+  "dam": "Poringalkuthu",
+  "gates": "sluice_valves",
+  "level_now": "421.00 m at 12:00",
+  "level_limit": "Hold at 419.40 m",
+  "max_release": "",
+  "hours": "06:00-18:00",
+  "period": "",
+  "conditions": [
+   "night_emergency"
+  ],
+  "restrictions": [
+   "entering",
+   "bathing",
+   "washing",
+   "photography"
+  ]
+ },
+ "second": {
+  "order_no": "DCTSR/5828/2026-K1",
+  "order_date": "2026-08-01",
+  "dam": "Poringalkuthu",
+  "river": "Chalakudy",
+  "gates": "sluice_valves",
+  "flow_now": "yes",
+  "level_now": "421.00 m at 12:00",
+  "level_limit": "Hold at 419.40 m",
+  "max_release": "",
+  "hours": "06:00-18:00",
+  "period": "",
+  "conditions": [
+   "until_threat_ends",
+   "night_emergency",
+   "The engineer asked to open sluice valves only in an emergency, if the level reaches 422.00 m"
+  ],
+  "restrictions": [
+   "entering",
+   "bathing",
+   "washing",
+   "photography",
+   "fishing",
+   "tourist_spots"
+  ],
+  "warning_bodies": [
+   "Chalakudy Municipality",
+   "Athirappilly Panchayat",
+   "Pariyaram Panchayat",
+   "Meloor Panchayat",
+   "Kadukutty Panchayat",
+   "Annamanada Panchayat",
+   "Kuzhur Panchayat",
+   "Eriyad Panchayat"
+  ],
+  "tasks": [
+   "Executive Engineer, Research & Dam Safety Division, Idamalayar | Inform the District Disaster Management Authority and departments before opening the gates in stages",
+   "District Police Chief, Thrissur (Rural) | Restrict entering the river, bathing, washing clothes and photography; prepare for emergencies",
+   "Tahsildars of Chalakudy, Mukundapuram and Kodungallur; Joint Director, Local Self Government Department Thrissur | Take precautions, including preparing flood relief camps",
+   "Municipality and panchayat secretaries | Warn the public by loudspeaker",
+   "Deputy Director of Fisheries | Strictly control fishing in the Chalakudy River",
+   "Divisional Forest Officers, Chalakudy and Vazhachal | Strict control and safety at riverside tourist spots",
+   "District Fire Officer | Prepare for emergencies",
+   "District Information Officer | Issue warnings through TV, radio and newspapers",
+   "Executive Engineer, Research & Dam Safety Division, Idamalayar | Report the dam water level every hour to the District Emergency Operations Centre",
+   "Revenue Divisional Officer, Irinjalakuda | Supervise all of the above"
+  ]
+ },
+ "sources": {
+  "order_no": {
+   "quote": "ഉത്തരവ് നമ്പർ DCTSR/5828/2026-K1",
+   "places": [
+    [
+     1,
+     780,
+     818
+    ]
+   ],
+   "english": "Order number DCTSR/5828/2026-K1"
+  },
+  "order_date": {
+   "quote": "തീയതി : 01.08.2026",
+   "places": [
+    [
+     1,
+     780,
+     818
+    ]
+   ],
+   "english": "Date: 01.08.2026"
+  },
+  "dam": {
+   "quote": "പൊരിങ്ങൽക്കുത്ത് ഡാമിലെ അധികജലം",
+   "places": [
+    [
+     1,
+     232,
+     300
+    ]
+   ],
+   "english": "Excess water in Poringalkuthu dam"
+  },
+  "river": {
+   "quote": "ചാലക്കുടിപുഴയിലേക്ക് ഒഴുക്കുന്നത്",
+   "places": [
+    [
+     1,
+     265,
+     300
+    ]
+   ],
+   "english": "Releasing it into the Chalakudy River"
+  },
+  "gates": {
+   "quote": "സ്ലൂയിസ് വാൽവുകൾ ഘട്ടം ഘട്ടമായി തുറക്കുവാനും",
+   "places": [
+    [
+     2,
+     92,
+     165
+    ]
+   ],
+   "english": "To open the sluice valves in stages"
+  },
+  "level_now": {
+   "quote": "ഉച്ചയ്ക്ക് 12 മണി സമയത്തെ ... ജലനിരപ്പ് 421.00 മീറ്ററാണ്",
+   "places": [
+    [
+     1,
+     922,
+     998
+    ]
+   ],
+   "english": "At 12 noon ... the water level is 421.00 metres"
+  },
+  "level_limit": {
+   "quote": "ക്രെസ്റ് ലെവലായ 419.40m നിലനിറുത്തുന്നതിന്",
+   "places": [
+    [
+     1,
+     1000,
+     1076
+    ]
+   ],
+   "english": "To hold the level at the crest level, 419.40 m"
+  },
+  "hours": {
+   "quote": "പകൽ സമയം (രാവിലെ 6 മണി മുതൽ വൈകിട്ട് 6 മണി വരെയുള്ള സമയങ്ങളിൽ)",
+   "places": [
+    [
+     1,
+     1832,
+     1908
+    ],
+    [
+     2,
+     92,
+     128
+    ]
+   ],
+   "english": "In the daytime (from 6 in the morning to 6 in the evening)"
+  },
+  "conditions": {
+   "quote": "ജലനിരപ്പ് 422.00 മീറ്റർ എത്തുന്ന അടിയന്തര സാഹചര്യത്തിൽ മാത്രം ... പ്രളയഭീഷണി ഒഴിവാകുന്നതുവരെ ... അടിയന്തര ഘട്ടത്തിൽ മാത്രം ജില്ലാ കളക്ടറുടെ അനുമതിയോടെ രാത്രികാലങ്ങളിലും",
+   "places": [
+    [
+     1,
+     1160,
+     1312
+    ],
+    [
+     1,
+     1555,
+     1670
+    ],
+    [
+     1,
+     1675,
+     1830
+    ]
+   ],
+   "english": "Only in an emergency, when the level reaches 422.00 metres ... until the flood threat ends ... also at night, only in an emergency, with the District Collector's permission"
+  },
+  "restrictions": {
+   "quote": "പുഴയിൽ ഇറങ്ങുന്നതിനും പുഴയിൽ കുളിക്കുന്നതിനും വസ്ത്രങ്ങൾ അലക്കുന്നതിനും ഫോട്ടോ എടുക്കുന്നതിനും ... മത്സ്യബന്ധനത്തിന് ... വിനോദ സഞ്ചാര കേന്ദ്രങ്ങളിൽ",
+   "places": [
+    [
+     2,
+     645,
+     730
+    ],
+    [
+     2,
+     1312,
+     1425
+    ],
+    [
+     2,
+     1442,
+     1595
+    ]
+   ],
+   "english": "Entering the river, bathing in the river, washing clothes and taking photos ... fishing ... tourist spots on the river bank"
+  },
+  "warning_bodies": {
+   "quote": "ചാലക്കുടി മുൻസിപ്പൽ സെക്രട്ടറി, അതിരപ്പിള്ളി ഗ്രാമപഞ്ചായത്ത് സെക്രട്ടറി ...",
+   "places": [
+    [
+     2,
+     1065,
+     1295
+    ]
+   ],
+   "english": "Chalakudy municipal secretary, Athirappilly panchayat secretary ... and the others listed"
+  },
+  "tasks": {
+   "quote": "നിർദ്ദേശങ്ങൾ 1-9",
+   "places": [
+    [
+     2,
+     365,
+     480
+    ],
+    [
+     2,
+     570,
+     1775
+    ],
+    [
+     3,
+     100,
+     311
+    ]
+   ],
+   "english": "The numbered directions, each naming an officer and a duty"
+  },
+  "flow_now": {
+   "quote": "ഡാമിന്റെ ക്രസ്റ്റ് ഗേറ്റുകൾ തുറന്ന് വച്ച് അധികജലം ചാലക്കുടിപുഴയിലേക്ക് ഒഴുക്കിവരുന്നതുമാണ്",
+   "places": [
+    [
+     1,
+     1036,
+     1122
+    ]
+   ],
+   "english": "The dam's crest gates are being kept open and excess water is being released into the Chalakudy River"
+  }
+ },
+ "about": "Newest order. A red alert day, and night release is allowed only in an emergency."
+}
